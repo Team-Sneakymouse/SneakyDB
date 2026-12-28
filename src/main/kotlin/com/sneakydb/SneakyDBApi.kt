@@ -11,7 +11,7 @@ import kotlin.jvm.JvmSuppressWildcards
  *
  * Keep signatures to JDK types only (no Kotlin, Paper, JDBC or Hikari types) and add overloads rather than changing them;
  * consumers pin a version with compileOnly, and many implement this interface as a test double, so grep them first:
- * lom-phone-app, resource-pipeline, SneakyCharacterManager-Paper, SneakyJobBoard, SneakyLeveling, SneakyMail, SneakyMisc,
+ * lom-phone-app, resource-pipeline, SneakyCharacterManager-Paper, SneakyLeveling, SneakyMail, SneakyMisc,
  * SneakyMobile, SneakyPipeMonitor, SneakyPlots, SneakyPrototypeKit, SneakyRoamin. New methods need a default body.
  */
 interface SneakyDBApi {
